@@ -1,0 +1,4 @@
+[sqlfluff]
+dialect = bigquery
+max_line_length = 140
+exclude_rules = CP03, RF04

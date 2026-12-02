@@ -1,0 +1,5 @@
+tests/
+sql/
+.git/
+.env
+__pycache__/
